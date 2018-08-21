@@ -2,7 +2,7 @@ Docs
 ----
 
 Excellent documentation is very helpful for all developers and us!!  
-Find [docs issues]() and feel free to write them:pencil2:
+Find [docs issues](https://github.com/yenom/BitcoinKit/issues?q=is%3Aissue+is%3Aopen+label%3Adocumentation) and feel free to write them:pencil2:
 
 Here is a quote from [Documenting Swift Code in Xcode Using Markdown and Jazzy](https://www.appcoda.com/swift-markdown/).  
 When you write docs, please check these points:sparkles::sparkles::sparkles:
